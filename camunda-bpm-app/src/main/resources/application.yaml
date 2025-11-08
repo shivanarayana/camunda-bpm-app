@@ -1,0 +1,11 @@
+# Camunda Project's application.yaml (The separate app running on port 8080)
+server:
+  port: 8080
+  servlet:
+    # This is the correct YAML indentation and structure for context-path
+    context-path: /
+
+camunda:
+  bpm:
+    webapp:
+      enabled=true:
